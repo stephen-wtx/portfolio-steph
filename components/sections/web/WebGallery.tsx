@@ -5,6 +5,7 @@ import { gsap } from "@/lib/animations/gsap";
 import { WEB_PROJECTS } from "@/lib/data/webProjects";
 import { WebProjectCard } from "./WebProjectCard";
 import { ProjectPagination } from "@/components/sections/design/ProjectPagination";
+import { MobileScrollIndicator } from "@/components/sections/MobileScrollIndicator";
 
 const PROJECTS_PER_PAGE = 3;
 const TOTAL_PAGES = Math.ceil(WEB_PROJECTS.length / PROJECTS_PER_PAGE);
@@ -122,6 +123,9 @@ export function WebGallery() {
           />
         ))}
       </div>
+
+      {/* Mobile vertical scroll indicator */}
+      <MobileScrollIndicator scrollContainerRef={gridRef} />
 
       {/* Dynamic Pagination */}
       <ProjectPagination

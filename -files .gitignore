@@ -1,0 +1,48 @@
+[33m1af9357[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;32mmods[m[33m)[m Projeto concluído
+ .gitignore                                        |   41 [32m+[m
+ AGENTS.md                                         |   17 [32m+[m
+ README.md                                         |   36 [32m+[m
+ app/favicon.ico                                   |  Bin [31m0[m -> [32m15086[m bytes
+ app/globals.css                                   |   27 [32m+[m
+ app/layout.tsx                                    |   33 [32m+[m
+ app/page.tsx                                      |    9 [32m+[m
+ components/sections/Hero.tsx                      |  406 [32m++[m
+ components/sections/design/DesignGallery.tsx      |  169 [32m+[m
+ components/sections/design/DesignProjectCard.tsx  |   96 [32m+[m
+ components/sections/design/ProjectPagination.tsx  |   86 [32m+[m
+ components/sections/design/ProjectViewer.tsx      |  141 [32m+[m
+ components/sections/web/WebGallery.tsx            |  134 [32m+[m
+ components/sections/web/WebProjectCard.tsx        |  102 [32m+[m
+ eslint.config.mjs                                 |   18 [32m+[m
+ lib/animations/gsap.ts                            |   10 [32m+[m
+ lib/data/designProjects.ts                        |   63 [32m+[m
+ lib/data/webProjects.ts                           |   52 [32m+[m
+ lib/utils/cn.ts                                   |    5 [32m+[m
+ next.config.ts                                    |   17 [32m+[m
+ package-lock.json                                 | 6852 [32m+++++++++++++++++++++[m
+ package.json                                      |   28 [32m+[m
+ public/file.svg                                   |    1 [32m+[m
+ public/globe.svg                                  |    1 [32m+[m
+ public/images/hero.jpg                            |  Bin [31m0[m -> [32m422566[m bytes
+ public/images/projetos/design/Apple Service.jpg   |  Bin [31m0[m -> [32m387481[m bytes
+ public/images/projetos/design/Debate.jpg          |  Bin [31m0[m -> [32m310098[m bytes
+ public/images/projetos/design/HAM.jpg             |  Bin [31m0[m -> [32m819037[m bytes
+ public/images/projetos/design/christmas.jpg       |  Bin [31m0[m -> [32m2621312[m bytes
+ public/images/projetos/design/eu-sou-daqui_02.png |  Bin [31m0[m -> [32m459242[m bytes
+ public/images/projetos/design/mind-calc.jpg       |  Bin [31m0[m -> [32m564359[m bytes
+ public/images/projetos/design/sep-7.jpg           |  Bin [31m0[m -> [32m725269[m bytes
+ public/images/projetos/design/shopsync.jpg        |  Bin [31m0[m -> [32m756714[m bytes
+ public/images/projetos/design/things digital.jpg  |  Bin [31m0[m -> [32m674048[m bytes
+ public/images/projetos/web/brije-haven.png        |  Bin [31m0[m -> [32m414409[m bytes
+ public/images/projetos/web/helpdesk.png           |  Bin [31m0[m -> [32m152142[m bytes
+ public/images/projetos/web/mindstack.png          |  Bin [31m0[m -> [32m624304[m bytes
+ public/images/projetos/web/shakia-optica.png      |  Bin [31m0[m -> [32m1241684[m bytes
+ public/images/projetos/web/smartkampus.png        |  Bin [31m0[m -> [32m87137[m bytes
+ public/images/projetos/web/take-away.png          |  Bin [31m0[m -> [32m462920[m bytes
+ public/next.svg                                   |    1 [32m+[m
+ public/vercel.svg                                 |    1 [32m+[m
+ public/videos/design.webm                         |  Bin [31m0[m -> [32m481731[m bytes
+ public/videos/web.webm                            |  Bin [31m0[m -> [32m522526[m bytes
+ public/window.svg                                 |    1 [32m+[m
+ tsconfig.json                                     |   34 [32m+[m
+ 46 files changed, 8381 insertions(+)

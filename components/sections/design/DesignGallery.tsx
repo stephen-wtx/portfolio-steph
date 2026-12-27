@@ -9,6 +9,7 @@ import {
 import { DesignProjectCard } from "./DesignProjectCard";
 import { ProjectPagination } from "./ProjectPagination";
 import { ProjectViewer } from "./ProjectViewer";
+import { MobileScrollIndicator } from "@/components/sections/MobileScrollIndicator";
 
 const PROJECTS_PER_PAGE = 3;
 const TOTAL_PAGES = Math.ceil(DESIGN_PROJECTS.length / PROJECTS_PER_PAGE);
@@ -149,6 +150,9 @@ export function DesignGallery() {
           />
         ))}
       </div>
+
+      {/* Mobile vertical scroll indicator */}
+      <MobileScrollIndicator scrollContainerRef={gridRef} />
 
       {/* 3/3 Pagination */}
       <ProjectPagination
