@@ -113,7 +113,7 @@ export function WebGallery() {
       {/* Editorial Asymmetric Grid (3 projects per page) */}
       <div
         ref={gridRef}
-        className="grid w-full max-w-5xl grid-cols-1 gap-3.5 overflow-y-auto md:grid-cols-12 md:gap-4 md:overflow-visible"
+        className="no-scrollbar grid w-full max-w-5xl grid-cols-1 gap-3.5 overflow-y-auto md:grid-cols-12 md:gap-4 md:overflow-visible"
       >
         {visibleProjects.map((project, idx) => (
           <WebProjectCard
